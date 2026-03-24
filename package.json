@@ -1,0 +1,19 @@
+{
+  "name": "test-string-utils",
+  "version": "1.0.2",
+  "description": "Simple string utility functions",
+  "main": "index.js",
+  "exports":{
+    ".": "./index.js",
+    "./capitalize": "./src/capitalize.js",
+    "./reverse": "./src/reverse.js"
+  },
+  "license": "MIT",
+  "type": "module",
+   "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
